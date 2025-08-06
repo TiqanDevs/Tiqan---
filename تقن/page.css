@@ -1,0 +1,1220 @@
+/*
+  ========================================
+  تعريف الخطوط المحلية
+  ========================================
+*/
+@font-face {
+    font-family: 'Almarai';
+    src: url('fonts/Almarai-Light.ttf') format('truetype');
+    font-weight: 300;
+}
+@font-face {
+    font-family: 'Almarai';
+    src: url('fonts/Almarai-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+@font-face {
+    font-family: 'Almarai';
+    src: url('fonts/Almarai-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+@font-face {
+    font-family: 'Almarai';
+    src: url('fonts/Almarai-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+}
+
+/*
+  ========================================
+  تطبيق الخط على عناصر الموقع
+  ========================================
+*/
+body {
+    font-family: 'Almarai', sans-serif;
+}
+
+*{
+    font-family: 'Almarai', sans-serif;
+    color: #00134a;
+    padding: 0%;
+    margin: 0%;
+}
+
+/*
+  ========================================
+  تنسيق شاشة Splash Screen
+  ========================================
+*/
+/* #splash-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f1f1f1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; 
+    transition: opacity 0.5s ease;
+}
+
+#splash-screen.fade-out {
+    opacity: 0;
+    visibility: hidden;
+} */
+
+html {
+  scroll-behavior: smooth;
+}
+
+#background{
+    background-color: #f1f1f1;
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+    width: 90%;
+    margin:auto;
+    padding: 40px;
+    padding-top: 50px;
+    direction: rtl;
+
+}
+
+.logo{
+    width: 70px;
+}
+
+ul li{
+    display:inline-block;
+    list-style: none;
+}
+ul li a{
+    color: #00134a;
+    text-decoration: none;
+    margin: 30px;
+    padding-bottom: 5px;
+    font-weight:bold;
+}
+
+.main-section{
+    direction: rtl;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding-left: 100px;
+    padding-bottom: 100px;
+    padding-top: 10px;
+    text-align: right;
+
+}
+
+ .text-container {
+
+    color: #00134a;
+    flex: 1;
+    align-items: center;
+    text-align: right;
+    padding-right: 70px;
+
+}
+
+.text-container .description {
+    color: #00134a;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+
+/* From Uiverse.io by cssbuttons-io */ 
+.main-button {
+  --color: #007bff;
+  font-family: inherit;
+  display: inline-block;
+  width: 8em;
+  height: 2.6em;
+  line-height: 2.5em;
+  margin-top: 5px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  border: 3px solid var(--color);
+  transition: color 0.5s;
+  z-index: 1;
+  font-size: 17px;
+  border-radius: .6rem;
+  font-weight:bold;
+  color: var(--color);
+}
+
+.main-button:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  background: var(--color);
+  height: 150px;
+  width: 200px;
+  border-radius: 50%;
+}
+
+.main-button:hover {
+  color: #fff;
+}
+
+.main-button:before {
+  top: 100%;
+  left: 100%;
+  transition: all 0.7s;
+}
+
+.main-button:hover:before {
+  top: -30px;
+  left: -30px;
+}
+
+.main-button:active:before {
+  background-color:  #007bff ;
+  transition: background 0s;
+}
+
+
+.underline {
+    width: 80px;
+    height: 4px;
+    border-radius: 10px;
+    background-color:  #007bff ;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    margin-right: 0;
+    margin-left: auto; /* يدفع العنصر إلى الجهة اليمنى */
+    display: block; /* ضروري لأن margin-left:auto لا يعمل إلا مع block */
+    transition: width 0.3s ease;
+}
+ .text-container:hover .underline {
+  width: 130px;
+}
+ .content:hover .underline {
+  width: 100px;
+}
+.section-heading:hover .underline {
+  width: 100px;
+}
+
+
+
+#logos{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+    width: 200px;
+    padding-left: 72%;
+}
+#logos img {
+  /* هنا نحدد الانتقال على العنصر الأساسي */
+  transition: transform 0.5s ease-in-out;
+}
+
+#logos img:hover {
+  /* هنا نطبق التحول فقط */
+  transform: scale(1.2);
+}
+
+#logos img{
+    padding: 50px;
+}
+
+
+
+.section {
+    color: #00134a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    padding-left: 200px;
+    padding-right: 150px;
+    text-align: right;
+}
+
+/* تنسيقات إضافية خاصة بالأقسام */
+/* قسم "رسالتنا" (Mission) */
+.section-mission {
+    padding-right: 150px;
+    padding-left: 0; /* نُلغي الـ padding-left العام */
+}
+
+/* تنسيق عنوان قسم رؤيتنا */
+.section-vision .main-title {
+    padding-left: 50px;
+}
+
+.content {
+    flex: 1;
+}
+
+.image-container {
+    flex: 1;
+}
+
+#messege-img{
+  margin-right: 10px;
+}
+
+.image-container img {
+    width: 70%;
+    height: 70%;
+}
+
+.main-title {
+    font-size: 48px;
+    color: #00134a;
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+.content .description {
+    font-size: 20px;
+    font: weight 600;
+    color: #00134a;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+/* التنسيقات الخاصة بشاشة اللاب توب */
+/* هذا الكود يعيد تصميم شاشة اللاب توب كما كان */
+
+/* تنسيق قسم رسالتنا */
+.section-mission {
+    padding-right: 150px;
+}
+
+/* تنسيق عنوان قسم رؤيتنا */
+.section-vision .main-title {
+    padding-left: 50px;
+}
+
+/* تعديلات إضافية للقسم الثاني (رسالتنا) */
+.mission .content {
+  
+    order: 2; /* يجعل النص يأتي بعد الصورة */
+}
+
+.mission .image-container {
+    order: 1; /* يجعل الصورة تأتي قبل النص */
+}
+
+/* تعديلات إضافية للقسم الثالث (رؤيتنا) */
+.vision .content {
+    order: 1; /* يجعل النص يأتي قبل الصورة */
+}
+
+.vision .image-container {
+    order: 2; /* يجعل الصورة تأتي بعد النص */
+}
+
+
+#services {
+    background-color: #f5f6fa;
+    direction: rtl;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  color: #001e50;
+  margin-bottom: 10px;
+}
+
+.underline-s {
+  width: 50px;
+  height: 4px;
+  background-color:  #007bff ;
+  margin: 0 auto 40px auto;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.section-header:hover .underline-s {
+  width: 70px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  text-align: right;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  min-height: 150px; /* ارتفاع ثابت أنيق */
+}
+
+.service-card:hover {
+  transform: scale(1.03); /* تكبير خفيف */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  padding-bottom: 60px; /* نفتح مساحة للزر */
+}
+
+
+.service-card img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 16px;
+}
+
+.service-card h3 {
+  font-size: 18px;
+  color: #001e50;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+        
+.cta-btn {
+  font-family: 'Almarai', sans-serif;
+  position:absolute;
+  bottom: 20px;
+  right: 24px;
+  opacity: 0;
+  visibility: hidden;
+  background-color: #00134a;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  
+}
+
+.service-card:hover .cta-btn {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+
+/* القسم الكامل */
+.works-section {
+  padding: 60px 20px;
+  background-color: #ffffff;
+  text-align: right;
+}
+.section-heading{
+  padding-top: 50px;
+  padding-right: 200px;
+  padding-bottom: 20px;
+}
+.section-title {
+  text-align: right;
+  direction: rtl;
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #0a0a23;
+  display:flex;
+}
+
+/* شبكة الكروت */
+.works-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* كرت المشروع */
+.work-card {
+  text-align: right;
+  width: 210px;
+  height: 250px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* هذا الكود لإعادة تفعيل تأثير الـ hover لكروت الأعمال */
+.works-section .work-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.works-section .work-card:hover {
+    transform: translateY(-10px) !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* صورة وهمية */
+.work-image img {
+  width: 100%;
+  height: 140px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+/* العنوان والوصف */
+.work-title {
+  text-align: right;
+  direction: rtl;
+  font-size: 18px;
+  margin: 0 0 8px;
+  color:#00134a;
+  display: flex;
+}
+
+.work-desc {
+  text-align: right;
+  direction: rtl;
+  font-size: 14px;
+  color: #0a0a23c2;
+  margin-bottom: 20px;
+}
+
+/*
+  ========================================
+  تنسيق قسم الـ CTA (Desktop)
+  ========================================
+*/
+.cta-section {
+    padding: 30px 0;
+}
+
+.cta-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-image: linear-gradient(to top left, #007bff ,#007bff); /* Dark blue to slightly lighter blue */    
+    color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    direction: rtl;
+    overflow: hidden; /* مهم لإخفاء أي جزء زائد من الفيديو */
+}
+
+.cta-video-container {
+    flex: 1;
+    height: 100%;
+    overflow: hidden;
+}
+.cta-video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* مهم لضمان أن الفيديو يملأ المساحة بدون تشويه */
+}
+
+.cta-content {
+    flex: 1;
+    padding: 50px;
+    text-align: right;
+}
+.cta-title {
+    color: #ffffff;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.cta-description {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.cta-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #ffffff;
+    color: #00134a;
+    border-color: transparent;
+    font-weight:bolder;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.cta-button:hover {
+    background-color: #e2e2e2;
+}
+
+
+/* Footer */
+
+.site-footer {
+  background-color: #001e50;
+  color: #ffffff;
+  padding: 40px;
+  margin-top: 100px;
+  direction: rtl;
+  text-align: right;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  color:#ffffff
+}
+
+.footer-logo img{
+  padding-top: 5px;
+  padding-right: 5px;
+  width: 50px;
+  height: auto;
+}
+
+.footer-links{
+  margin-right: 120px;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #445998;
+}
+
+.social-icons {
+  padding-top: 30px;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center; /* أو right لو تبغى */
+}
+
+.social-icons a {
+  color: #fff; /* غيّر حسب خلفيتك */
+  font-size: 22px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a i{
+  color:#ffffff;
+}
+
+
+.social-icons a:hover {
+  color: #00d0ff;
+  transform: scale(1.2);
+}
+
+
+.footer-contact #Email a img {
+  width: 30px;
+  margin-left: 13px;
+}
+#Email{
+  align-items: center;
+  padding-bottom: 10px;
+}
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #ffffff;
+  border-top: 1px solid #ffffff33;
+}
+.footer-bottom p{
+  color:#ffffff
+}
+.footer-contact h4, p{
+  color: #ffffff ;
+}
+
+
+/* Responsive Header with Hamburger Menu */
+
+/* Default Header Styles - Desktop */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row-reverse;
+  width: 80%;
+  margin: auto;
+  padding: 40px;
+}
+
+.logo {
+  width: 55px;
+}
+
+ul {
+  display: flex;
+  gap: 20px;
+}
+
+ul li {
+  list-style: none;
+}
+
+ul li a {
+  color: #00134a;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Hamburger Styles - Hidden on Desktop */
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #00134a;
+  border-radius: 2px;
+}
+
+
+/* ... أكواد الـ CSS الحالية لموقعك هنا ... */
+
+/* تنسيقات جديدة للنافذة المنبثقة وأيقونات التواصل الاجتماعي وزر الواتساب */
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 400px;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+/*
+  ========================================
+  تنسيق الأيقونات داخل النافذة المنبثقة (أكثر تحديداً)
+  ========================================
+*/
+.modal-content .social-icon {
+    font-size: 20px;
+    transition: transform 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+}
+
+/* هذا الكود يستهدف عنصر الأيقونة (i) مباشرة داخل النافذة ويعطيه اللون */
+.modal-content .social-icon i {
+    color: #00134a !important; /* نستخدم !important لضمان الأولوية */
+}
+
+.modal-content .fa-whatsapp { color: #ffffff !important; }
+
+.modal-content h2 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+/* تنسيقات الصورة (Lottie Animation) */
+.contact-img {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.contact-img dotlottie-wc {
+    width: 300px;
+    height: auto;
+    display: block; /* نجعله block ليعمل الـ margin auto */
+    margin: 0 auto; /* هذا السطر يوسّط الصورة */
+}
+
+.close-button {
+    color: #aaa;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.social-icon {
+    font-size: 38px;
+    color: #555;
+    transition: transform 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icon:hover {
+    transform: translateY(-5px);
+    color: #05478e;
+}
+
+
+.whatsapp-button {
+    display: block;
+    width: calc(100% - 20px);
+    background-color: #00134a;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    padding-right: 20px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.whatsapp-button i {
+    margin: 20px;
+    font-size: 25px;
+}
+
+.whatsapp-button:hover {
+    background-color: #0b2570;
+    transform: translateY(-2px);
+}
+.modal.show {
+    display: flex;
+}
+
+
+
+/* ==== Header الأساسي ==== */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row-reverse;
+  width: 80%;
+  margin: auto;
+  padding: 30px 0;
+  position: relative;
+}
+
+/* شعار */
+.logo {
+  width: 55px;
+}
+
+/* روابط التنقل */
+.nav-links {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  flex-direction: row-reverse;
+}
+
+.nav-links li a {
+  color: #00134a;
+  text-decoration: none;
+  font-weight: bold;
+  padding-bottom: 5px;
+}
+
+/* زر الهامبرغر */
+.menu-toggle {
+  display: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #00134a;
+  z-index: 1001;
+}
+
+
+
+/*
+  ========================================
+  Media Queries for Responsive Design
+  ========================================
+*/
+
+/* شاشات الجوالات (أقل من 768px) */
+@media screen and (max-width: 768px) {
+
+    /* الترويسة (Header) */
+    header {
+        width: 90%;
+        padding: 20px 0;
+        align-items: flex-start;
+        flex-direction: row-reverse;
+    }
+
+    .logo {
+      padding: 20px;
+        width: 50px;
+    }
+
+    .menu-toggle {
+      padding: 20px;
+      display: block;
+    }
+    
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 60px; /* أو حسب الارتفاع المناسب */
+        right: 5%; /* يوازي يمين الهيدر */
+        flex-direction: column;
+        background-color: #f1f1f1;
+        width: 90%;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        text-align: right;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-links li {
+        margin-bottom: 15px;
+    }
+
+    .nav-links a {
+        font-size: 18px;
+        margin: 0;
+        display: block;
+    }
+
+    /* قسم المقدمة (Main Section) */
+    .main-section {
+        flex-direction: column-reverse; /* نقلب الترتيب لتظهر الصورة تحت النص */
+        padding: 50px 20px;
+        text-align: center;
+        padding-left: 20px;
+        padding-bottom: 20px;
+    }
+
+    .text-container {
+        text-align: center;
+        padding-right: 0;
+        order: 2; /* تأكد أن النص يأتي بعد الصورة */
+    }
+
+    .main-title {
+        font-size: 36px;
+    }
+
+    .description {
+        font-size: 20px;
+    }
+    
+    .text-container .description{
+        font-size: 22px;
+    }
+
+    .underline {
+        margin: 5px auto 15px auto; /* نوسّط الخط */
+    }
+
+    #main-image {
+        order: 1; /* تأكد أن الصورة تأتي قبل النص */
+        margin-bottom: 30px;
+    }
+    dotlottie-wc{
+        width: 350px !important;
+        height: auto !important;
+    }
+
+    #logos {
+        width: 100%;
+        padding-left: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: auto;
+    }
+    #logos img{
+        padding: 15px;
+        width: 35px;
+    }
+
+
+    /* الأقسام العامة (Section) مثل "من نحن" و "رسالتنا" */
+    .section {
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .section .content {
+        order: 2;
+        text-align: center;
+    }
+
+    .section .image-container {
+        order: 1;
+        margin-bottom: 30px;
+    }
+    .main-title {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    .content .description {
+        font-size: 16px;
+    }
+
+    .section-mission .image-container {
+      padding-right: 50px;
+        order: 1;
+    }
+    .section-mission .content {
+        order: 2;
+    }
+
+    .section-vision .content {
+        order: 2;
+    }
+    .section-vision .image-container {
+        order: 1;
+    }
+
+    .section-heading, .works-section .section-heading{
+        padding-right: 20px;
+        text-align: center;
+    }
+
+    .section-title {
+        text-align: center;
+        justify-content: center;
+    }
+
+
+    /* قسم الخدمات (Services) */
+    /* Services Section */
+    #services {
+        padding: 40px 10px;
+    }
+    .section-header h2 {
+        font-size: 24px;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* هذا هو التعديل الجديد */
+    .service-card {
+        padding-bottom: 50px;
+        min-height: 120px;
+        transition: all 0.3s ease; /* تأكد أن الـ transition موجود */
+    }
+    
+    /* أخفِ زر الـ CTA بشكل افتراضي على الجوال */
+    .cta-btn {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all 0.3s ease;
+    }
+    
+    /* عندما يلمس المستخدم الكرت، اظهر الزر */
+    .service-card:active .cta-btn,
+    .service-card:hover .cta-btn,
+    .service-card:focus .cta-btn {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+    
+    /* تأكد من أن البطاقات لا تتضرر عند التكبير */
+    .service-card:hover {
+        transform: scale(1.0); /* نُلغي التكبير على الجوال */
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05); /* نُلغي الـ box-shadow الخاص بالـ hover */
+    }
+
+
+    /* قسم أعمالنا (Works Section) */
+    .works-section {
+        padding: 40px 20px;
+        text-align: center; /* نوسّط المحتوى بالكامل */
+    }
+
+    .section-heading {
+        padding-right: 0;
+        text-align: center;
+    }
+    .section-heading .underline {
+        margin: 0 auto 20px auto;
+    }
+    
+    .section-title {
+        text-align: center;
+        justify-content: center;
+        font-size: 24px; /* تعديل حجم الخط ليكون مناسباً للجوال */
+    }
+
+    .works-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .work-card {
+        width: 90% !important; /* هذا السطر الأهم: يجبر العرض على أن يكون 90% */
+        max-width: 300px;
+        min-height: 250px;
+        height: auto;
+        padding: 15px;
+    }
+
+    .work-image img {
+        width: 100%;
+        height: 150px; /* نحدد ارتفاع ثابت للصور لتكون متناسقة */
+        object-fit: cover; /* هذا السطر هو الأهم: يتأكد أن الصورة تملأ الحيز المحدد دون أن تتشوه */
+        border-radius: 8px; /* نعدل الزوايا لتكون مناسبة */
+    }
+
+    .work-title {
+        font-size: 16px;
+    }
+    .work-desc {
+        font-size: 13px;
+    }
+
+
+    /*CTA-Section*/
+
+    .cta-video-container {
+        display: none;
+    }    
+     .cta-section {
+        padding: 50px 15px;
+    }
+    .cta-container {
+        flex-direction: column;
+    }
+    .cta-content {
+        padding: 30px;
+        text-align:right;
+    }
+    .cta-title {
+        font-size: 28px;
+    }
+    .cta-description {
+        font-size: 16px;
+    }
+    .cta-button {
+        width: 100%;
+    }
+    
+
+
+    /* Footer */
+    .site-footer {
+        padding: 30px 20px;
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    /* هذا هو التعديل الأساسي: إخفاء حاوية الروابط بالكامل */
+    .footer-links {
+        display: none;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding-top: 15px;
+    }
+
+    .footer-bottom {
+        padding-top: 15px;
+    }
+
+     /* تعديل تنسيق النافذة المنبثقة (Modal) */
+    .modal-content {
+        width: 80%;
+        max-width: none; /* نلغي الحد الأقصى للعرض */
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    .modal-content h3 {
+        font-size: 24px;
+    }
+
+    .modal-content p {
+        font-size: 16px;
+    }
+
+    .close-button {
+        font-size: 24px;
+        right: 10px;
+        top: 10px;
+    }
+
+    .modal-image {
+        width: 100%;
+        height: auto;
+    }
+}
